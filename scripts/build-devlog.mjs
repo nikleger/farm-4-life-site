@@ -44,6 +44,16 @@ const page = `<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Devlog · Farm 4 Life</title>
 <meta name="description" content="Notes from the making of Farm 4 Life, a cozy pixel regenerative farming game being playtested in the studio.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Farm 4 Life">
+<meta property="og:title" content="Devlog · Farm 4 Life">
+<meta property="og:description" content="Notes from the making of Farm 4 Life, a cozy pixel regenerative farming game being playtested in the studio.">
+<meta property="og:url" content="https://nikleger.github.io/farm-4-life-site/devlog/">
+<meta property="og:image" content="https://nikleger.github.io/farm-4-life-site/img/hero/share_1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Farm 4 Life farmyard in low sun, with the cottage, the well and the creek.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../img/logo/icon_strap_80.png" type="image/png">
 <link rel="stylesheet" href="../css/site.css">
 </head>
@@ -60,10 +70,10 @@ const page = `<!doctype html>
 ${parts.join('\n')}
 </main>
 <footer class="foot"><div class="foot-in">
-  <div><h2>Farm 4 Life</h2><p>More farm problems than you ever wished for!</p></div>
-  <div><img class="studio-logo" src="../img/logo/cartload_studios_cream.png" alt="Cartload Studios" width="132" height="76" loading="lazy"><p class="credit">by FractiousChimp at Cartload Studios</p><p><a href="mailto:studio@farm4.life">studio@farm4.life</a></p></div>
+  <div class="foot-game"><a href="../" aria-label="Farm 4 Life, home"><img class="game-logo" src="../img/logo/farm4life_wordmark_cream.png" alt="Farm 4 Life" width="170" height="94" loading="lazy"></a><p>More farm problems than you ever wished for!</p></div>
+  <div class="foot-studio"><img class="studio-logo" src="../img/logo/cartload_studios_cream.png" alt="Cartload Studios" width="140" height="81" loading="lazy"><p class="credit">Made by FractiousChimp at Cartload Studios</p><p><a href="mailto:studio@farm4.life">studio@farm4.life</a></p></div>
 </div>
-<p class="foot-line">Farm 4 Life · In studio playtesting, not public yet · <a href="../about/">About</a> · <a href="../press/">Press kit</a></p>
+<p class="foot-line">In studio playtesting, not public yet · <a href="../about/">About</a> · <a href="../press/">Press kit</a></p>
 </footer>
 </body>
 </html>

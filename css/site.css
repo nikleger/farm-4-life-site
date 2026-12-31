@@ -243,3 +243,19 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 .page-head .lede{max-width:640px}
 .post .still img{max-height:460px;object-fit:contain}
 .post .still img.cut{height:240px;max-height:240px;width:auto;image-rendering:pixelated;padding:16px}
+
+/* footer: game logo left, studio right */
+.foot-in{align-items:end}
+.foot-game .game-logo{display:block;width:220px;height:auto;margin:0 0 10px}
+.foot-game p{font-size:18px;margin:0}
+.foot-studio{text-align:right}
+.foot-studio .studio-logo{width:120px;margin:0 0 10px auto}
+.foot .foot-studio .credit{font-family:inherit;font-size:16px;margin:0 0 2px;color:#eadcc0}
+.foot-studio p{font-size:16px;margin:0}
+@media (max-width:760px){.foot-studio{text-align:left}.foot-studio .studio-logo{margin-left:0}.foot-game .game-logo{width:180px}}
+
+/* footer balance */
+.foot-in{align-items:center}
+.foot-game .game-logo{width:170px}
+.foot-studio .studio-logo{width:140px}
+@media (max-width:760px){.foot-in{gap:22px}}
