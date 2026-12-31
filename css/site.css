@@ -234,3 +234,12 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 .foot a{color:#f6e9cf}
 
 .studio-logo{display:block;width:132px;height:auto;margin:0 0 8px}
+.dl-months{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 18px}
+.dl-months a{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1.5px solid rgba(61,47,36,.25);border-radius:4px;background:rgba(255,250,238,.6);color:inherit;text-decoration:none;font-size:17px}
+.dl-months a:hover{border-color:rgba(61,47,36,.6)}
+.dl-months .n{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:#3d2f24;color:#f6efe0;font-size:13px}
+.post .post-title{font-family:var(--title);font-weight:700;font-size:30px;line-height:1.15;margin:10px 0 12px}
+.post.letter .post-title{font-style:italic}
+.page-head .lede{max-width:640px}
+.post .still img{max-height:460px;object-fit:contain}
+.post .still img.cut{height:240px;max-height:240px;width:auto;image-rendering:pixelated;padding:16px}
