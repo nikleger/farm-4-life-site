@@ -10,14 +10,9 @@
           "date": "30 December 2026",
           "title": "A name on the door",
           "body": [
-            "The studio needed a name, and so did the person running it. After a few rounds of names so bad we won't repeat them, FractiousChimp stuck. Fractious means unruly. Anyone who has watched him argue with a groundhog sprite knows it fits.",
-            "The studio is Cartload Studios, because most days on a small farm end with a cart of something. Usually wood. Sometimes regret. This website went up the same week, and you're reading it."
-          ],
-          "img": "../img/devlog/art/art__assets__terrain__props__cart.webp",
-          "alt": "A painted wooden farm cart.",
-          "kind": "Game art",
-          "cap": "The farm cart, which the studio is named after.",
-          "cut": true
+            "The studio needed a name, and so did the person running it. After a few rounds of names so bad we won't repeat them, FractiousChimp stuck.",
+            "What's more befitting than Cartload Studios for a group of digital monkeys led by a FractiousChimp, toiling to help you heal the soil and haul the harvest bounty home?"
+          ]
         },
         {
           "id": "felling-in-the-woods",
@@ -25,7 +20,7 @@
           "title": "Timber, eventually",
           "body": [
             "Felling a tree should be simple. Three swings, the tree falls, a log lands on the ground and a stump stays behind. For a while the log showed up before the tree had finished falling, and on one farm the stump and log only appeared after a click somewhere else on the screen.",
-            "Both are fixed in the studio build. The farmer now swings, the tree goes over, and only then does the wood hit the ground. The shot here is from deep in the woods, where trees belong."
+            "Both are fixed in the studio build. The farmer now swings, the tree goes over, and only then does the wood hit the ground."
           ],
           "img": "../img/stills/felling_forest.jpg",
           "alt": "The farmer swinging an axe at a tree deep in a mixed forest, with the word Timber above her.",
@@ -38,19 +33,19 @@
           "title": "Ten years of bare ground",
           "body": [
             "The farm has a plant simulation underneath it. Run it forward and you can watch a tired field heal, or not. In the test bench it used to grow a lush, messy wilderness even after a thousand years. This month, ten years in, the ground was still bare.",
-            "Something we changed had broken the ecosystem. Our plant lead is tracing it, starting with fallen leaves and needles that were souring the soil far faster than real ones do. The plan is to fix it in the test bench first, then bring it back into the farm once it grows weeds with ambition again."
+            "Something we changed had broken the ecosystem. Our plant lead is tracing it, starting with fallen leaves and needles that were souring the soil far faster than real ones do. The plan is to fix it in the test bench first, then bring it back into the farm."
           ],
-          "img": "../img/devlog/journal/journal_soil_living.jpg",
-          "alt": "A painted cross-section of living soil with roots, worms and fungi.",
+          "img": "../img/devlog/art/art__assets__journal__soil-grades__sq5-very-compact.webp",
+          "alt": "A painted tile of packed, bare soil.",
           "kind": "Game art",
-          "cap": "Living soil, the thing the simulation is supposed to make more of."
+          "cap": "Very compact soil, the kind ten bare years leaves behind."
         },
         {
           "id": "how-wide-is-a-shed",
           "date": "28 December 2026",
           "title": "How wide is a shed?",
           "body": [
-            "The tool shed looked fine from outside and roomy inside. Too roomy. Measured against a rake hanging on the wall, the inside came out around thirty feet across, which is a barn with ideas.",
+            "The tool shed looked fine from outside and roomy inside. Measured against a rake hanging on the wall, the inside came out around thirty feet across.",
             "FractiousChimp settled it at seven metres, the interior stayed as painted, and the outside is being scaled up to match. Every building now gets the same check: hold a long tool up to it and see if it still makes sense."
           ],
           "img": "../img/devlog/art/art__assets__journal__tool-shed__tool_wall_v9.webp",
@@ -95,7 +90,7 @@
           "date": "23 to 29 November 2026",
           "title": "Doors that make sense, and an evening sky",
           "body": [
-            "Every painted door now sits on the tile in front of it. Stand on that square, click the door, and you're in. The coop also grew tall enough to walk into, which the hens took personally.",
+            "Every painted door now sits on the tile in front of it. Stand on that square, click the door, and you're in. The coop also grew tall enough to walk into.",
             "The evening light follows the real sun for the date: a warm glow before sunset, a blue dusk after. The field crops were repainted at 128 pixels across, drawn from more than three hundred finished paintings."
           ],
           "img": "../img/devlog/art/art__assets__terrain__props__chicken_coop_front.webp",
@@ -109,7 +104,7 @@
           "title": "The last owners left junk",
           "body": [
             "Every farm you buy comes with somebody else's mess. Ours has stone piles, old wire, windfall and a couple of rotted bales along the field edges. A mattock deals with some of it. Wire cutters deal with the rest.",
-            "The junk is useful once you look at it twice. The stone pile can become a path, and the rotten bale goes in the compost. A storm will drop fresh branches in the woods, because the land never really finishes."
+            "The junk is useful once you look at it twice. The stone pile can become a path, and the rotten bale goes in the compost."
           ],
           "img": "../img/devlog/art/art__assets__fixer__debris__stone_pile_a.png",
           "alt": "A painted pile of field stones.",
@@ -123,7 +118,7 @@
           "title": "Pay day, bills, and a big decision",
           "body": [
             "On the first of the month the household gets paid, the bills go out and a statement lands on the table. Then you choose: keep the job or quit and farm. Half-time sits somewhere in between.",
-            "The same weekend our art lead's painted cottage keys and the SOLD sign went into the opening. Pull the sign and it comes down, which took more work than you'd think."
+            "The same weekend our art lead's painted cottage keys and the SOLD sign went into the opening. Pull the sign and it comes down."
           ],
           "img": "../img/stills/pay_day_and_bills_960.jpg",
           "alt": "The farm on pay day, with planted beds and the cottage.",
@@ -136,7 +131,7 @@
           "title": "The game opens in a traffic jam",
           "body": [
             "A new farm now starts in the car, stuck in traffic, daydreaming about a place of your own. From there it runs through the grocery run, the chores, the budget jar and the bank, and ends with the SOLD sign coming down.",
-            "These had been built as separate mini-games. On 3 November FractiousChimp said, \"let's make this playable,\" and by that evening they ran in order. The first full playtest was that Thursday at 7 PM. The chores game ran at ten frames a second, which is one way to make chores feel realistic."
+            "These had been built as separate mini-games. On 3 November FractiousChimp said, \"let's make this playable,\" and by that evening they ran in order. The first full playtest was that Thursday at 7 PM."
           ],
           "img": "../img/devlog/art/art__opening__beats__car__art__traffic__traffic_bg.webp",
           "alt": "A painted view of a traffic jam through a car windshield.",
@@ -156,11 +151,7 @@
           "body": [
             "For three months the whole game lived in one enormous file, and everyone wrote straight into it. On 29 October it was split into tidy pieces, and the studio cut v0.1.0, its first numbered build. Saves now carry a version, and every change gets reviewed and tested before it goes in.",
             "It's a studio build for playtesting, with a Feedback slip so testers can file notes from inside the game. Fifty old notes moved in on day one."
-          ],
-          "img": "../img/devlog/art/art__wiki__media__tool_shed.webp",
-          "alt": "A painted wooden tool shed.",
-          "kind": "Game art",
-          "cap": "The shed, where things get sorted."
+          ]
         },
         {
           "id": "the-tree-says-no",
@@ -214,7 +205,7 @@
           "title": "We let one room grow wild",
           "body": [
             "FractiousChimp asked for land that starts \"tired, not dead,\" then asked our plant lead what a worn-out field would do if the plants decided for themselves. By the next evening there was a test bench: one room you can run ten or twenty years forward to watch what comes back.",
-            "It started with a history. Decades of corn, and hay hauled off every year. You can't heal land without knowing how it got hurt."
+            "It started with a history. Decades of corn, and hay hauled off every year."
           ],
           "img": "../img/devlog/art/art__assets__journal__soil-grades__wild-sq1-crumbly.webp",
           "alt": "A painted tile of crumbly soil grown over with wild plants.",
@@ -227,7 +218,7 @@
           "title": "We opened the hive on a polaroid",
           "body": [
             "Looking inside a hive should feel like lifting a frame out of the box. We tried a cutaway of comb and bees, then a page from a field book. Both looked wrong on a farm.",
-            "We kept the polaroid. The labels around it are cream paper discs, easy to read at a glance. Bees are on the roadmap. They've been told."
+            "We kept the polaroid. The labels around it are cream paper discs, easy to read at a glance."
           ],
           "img": "../img/devlog/devlog_015_hive_open_polaroid.webp",
           "alt": "A polaroid of a hive frame covered in bees.",
@@ -274,11 +265,7 @@
           "body": [
             "The homestead became nine rooms, each with its own land. For a day the yard's trees and chickens kept turning up in the north room, and the main house appeared in all nine. Fourteen fixes later, everyone was back where they belonged.",
             "We also locked the grid at 64 pixels a tile. Every picture since has been sized to it."
-          ],
-          "img": "../img/devlog/art/art__wiki__media__homestead_atlas_3x3.webp",
-          "alt": "A painted map of the homestead split into a three-by-three grid of rooms.",
-          "kind": "Game art",
-          "cap": "The nine rooms."
+          ]
         },
         {
           "id": "the-rim",
@@ -288,10 +275,10 @@
             "The wooded edge of the farm got things worth picking: mushrooms, wild raspberries, edge flowers and lavender. Take a little and a patch rests about a week. Strip it and it sulks longer.",
             "A dozen finds fill the basket, and you carry it to the forager's hut and set it on the shelf. The journal got a Forage tab the same week, with question marks for everything you haven't found yet."
           ],
-          "img": "../img/devlog/devlog_008_forage_hut_cutaway_full.webp",
-          "alt": "A painted cutaway of the forager's hut with baskets on its shelves.",
+          "img": "../img/devlog/art/art__assets__forage__basket__lowbush_blueberry.webp",
+          "alt": "A painted handful of lowbush blueberries.",
           "kind": "Game art",
-          "cap": "The forager's hut."
+          "cap": "Lowbush blueberries, one of the edge finds."
         },
         {
           "id": "groundhog-and-axe",
@@ -348,10 +335,11 @@
             "We built a journal that teaches you as you play, with pages for how a plant grows, what goes wrong and what to try. Carrot got the first full page. We keep going back to carrot.",
             "By the third week there was a homestead to put it all on, with a house, a shed, a coop and a build mode to place them."
           ],
-          "img": "../img/devlog/art/art__wiki__media__homestead_map_parchment.webp",
-          "alt": "An early painted map of the homestead on parchment.",
+          "img": "../img/devlog/art/art__assets__journal__carrots__carrot_ready.png",
+          "alt": "A painted carrot ready to pull, from the journal.",
           "kind": "Game art",
-          "cap": "The first homestead map, in July."
+          "cap": "Carrot, from its journal page.",
+          "cut": true
         },
         {
           "id": "we-painted-plants",
@@ -359,7 +347,7 @@
           "title": "We painted plants first",
           "body": [
             "On the first of July we painted vegetables: carrot, fennel, leek, parsnip, the start of a kitchen garden. There was no map yet, and the farmer didn't walk. We wanted the plants right before we built a world around them.",
-            "By the fourth there was something you could play. Till, plant, water, end the day, and do it again. Small, but it was a farm."
+            "By the fourth there was something you could play. Till, plant, water, end the day, and do it again."
           ],
           "img": "../img/devlog/art/art__assets__crops__frames__carrot__ripe.png",
           "alt": "A painted ripe carrot.",
