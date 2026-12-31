@@ -15,17 +15,17 @@
           ]
         },
         {
-          "id": "felling-in-the-woods",
-          "date": "27 to 30 December 2026",
-          "title": "Timber, eventually",
+          "id": "the-land-heals",
+          "date": "29 to 30 December 2026",
+          "title": "The land heals if you let it",
           "body": [
-            "Felling a tree should be simple. Three swings, the tree falls, a log lands on the ground and a stump stays behind. For a while the log showed up before the tree had finished falling, and on one farm the stump and log only appeared after a click somewhere else on the screen.",
-            "Both are fixed in the studio build. The farmer now swings, the tree goes over, and only then does the wood hit the ground."
+            "The fix landed the same week. We ran the nine rooms forward and left them alone. The old paddock and the tired corn ground went to weeds, then to meadow, then to young woods, on our plant lead's real succession rules. Ten years, a hundred, a thousand. The engine that did it now lives in the game itself.",
+            "The same week, foraging started paying out: every clue you read and every plant you name earns points toward the next stamp. The farmer finally walks the row while she plants it, instead of sowing it from across the bed. And a felled tree now waits until it hits the ground before leaving a log."
           ],
-          "img": "../img/stills/felling_forest.jpg",
-          "alt": "The farmer swinging an axe at a tree deep in a mixed forest, with the word Timber above her.",
+          "img": "../img/devlog/nine_rooms_year1000_before_after.jpg",
+          "alt": "The nine rooms side by side after a thousand simulated years: on the left, before the fix, with wide bare paddocks; on the right, after, grown back into woods.",
           "kind": "Screenshot",
-          "cap": "Felling a tree at the edge of the woods."
+          "cap": "The nine rooms a thousand years on. Before the fix, bare paddocks. After, woods."
         },
         {
           "id": "ten-years-of-bare-ground",
@@ -61,10 +61,10 @@
             "Every plant in the journal is open to you from day one. Nobody locks the knowledge away. What gets better with practice is you: how far off you spot a patch, which clues you notice, what you think to cook with a find, and how sure you are it's safe to eat.",
             "Each level hands you one perk on its own, and lets you pick another from the few it opens. Safety plays differently by mode. On cozy, a bad pick is an inconvenience and a joke at your expense. On homestead, it's as unforgiving as real life, and that's what saves are for."
           ],
-          "img": "../img/cards/fiddlehead_macro.jpg",
-          "alt": "A painted close-up of curled fiddleheads.",
+          "img": "../img/cards/foraging_stamps.jpg",
+          "alt": "The Forage page of the field journal: foraging stamps level by level, from Close to the ground up to Well versed, with the stamp tray below.",
           "kind": "Game art",
-          "cap": "Fiddleheads, one of the first finds a sharp eye picks up."
+          "cap": "The foraging stamps in the field journal. Each level gives one stamp and opens two more to choose from."
         },
         {
           "id": "the-journal-gets-real-tabs",
@@ -111,6 +111,19 @@
           "kind": "Game art",
           "cap": "A stone pile, future path.",
           "cut": true
+        },
+        {
+          "id": "felling-in-the-woods",
+          "date": "5 to 14 November 2026",
+          "title": "Timber, eventually",
+          "body": [
+            "Felling a tree should be simple. Three swings, the tree falls, a log lands on the ground and a stump stays behind. For a while the log showed up before the tree had finished falling, and a tree with old logs lying beside it wouldn't fall at all.",
+            "Both got fixed that week. The farmer swings, the tree goes over, and only then does the wood hit the ground, with the log sized to its own stump."
+          ],
+          "img": "../img/stills/felling_forest.jpg",
+          "alt": "The farmer swinging an axe at a tree deep in a mixed forest, with the word Timber above her.",
+          "kind": "Screenshot",
+          "cap": "Felling a tree at the edge of the woods."
         },
         {
           "id": "pay-day",
@@ -188,10 +201,10 @@
             "Until October the weather picked sunny, cloudy or rainy at dawn and stuck with it. Now a storm has a shape: a calm morning, rising wind, rain and thunder at the peak, then warm gold before dusk.",
             "Playtesting turned up a farmer who walked straight through the cottage and every tree. Seventeen notes closed in two nights, and now the yard pushes back. She also stopped tripping over pebbles. \"I would expect something that small to be a step over object,\" FractiousChimp wrote, and now it is."
           ],
-          "img": "../img/devlog/devlog_022_yard_long_logs_clearing_crop.webp",
-          "alt": "The farmyard from above, with felled logs in a clearing.",
+          "img": "../img/stills/storm.jpg",
+          "alt": "The farmer standing between garden beds in heavy rain.",
           "kind": "Screenshot",
-          "cap": "The yard in October, logs and all."
+          "cap": "A storm rolling over the garden."
         }
       ]
     },
@@ -246,10 +259,10 @@
             "We used to build a walk out of stick figures, one frame at a time. It looked right on paper and terrible at play speed: flipping and strobing, with the same leg shuffling twice.",
             "Now we film first. A short clip, stills pulled at the right moments, and the farmer painted onto those stills frame by frame. She walks like a person now. Mostly."
           ],
-          "img": "../img/devlog/art/art__derivatives__farmer_idle_0.webp",
-          "alt": "The farmer standing, painted from filmed stills.",
+          "img": "../img/cards/farmer_walk_frames.png",
+          "alt": "Eight walking frames of the farmer: four from the side, four facing forward.",
           "kind": "Game art",
-          "cap": "The farmer, painted over filmed stills.",
+          "cap": "Her walk, frame by frame: side view and facing you.",
           "cut": true
         }
       ]
@@ -265,7 +278,11 @@
           "body": [
             "The homestead became nine rooms, each with its own land. For a day the yard's trees and chickens kept turning up in the north room, and the main house appeared in all nine. Fourteen fixes later, everyone was back where they belonged.",
             "We also locked the grid at 64 pixels a tile. Every picture since has been sized to it."
-          ]
+          ],
+          "img": "../img/devlog/nine_rooms_map_aug2026.jpg",
+          "alt": "The homestead map from the game: nine rooms in a three by three grid, some painted, some still pencil sketches.",
+          "cap": "The in-game map of the nine rooms that week, some still in pencil.",
+          "kind": "Screenshot"
         },
         {
           "id": "the-rim",
@@ -288,11 +305,10 @@
             "The groundhog arrived. It sits up, waddles and grazes head down, and it shows up near your crops at dusk and dawn, like they always do.",
             "The axe started felling trees in three swings, and you can build your first hugel mound from wood and compost. Soil stopped being a hidden number and became something you can see in the journal, improving one grade a season if you treat it right."
           ],
-          "img": "../img/devlog/art/art__assets__wildlife__groundhog_peek.png",
-          "alt": "A painted groundhog peeking up.",
-          "kind": "Game art",
-          "cap": "The groundhog, already plotting.",
-          "cut": true
+          "img": "../img/stills/groundhog_burrow.jpg",
+          "alt": "A groundhog by its burrow at the edge of the carrot bed, with the farmer standing in the garden.",
+          "kind": "Screenshot",
+          "cap": "The groundhog by its burrow, eyeing the carrots."
         },
         {
           "id": "the-garden-you-walk",
@@ -335,10 +351,10 @@
             "We built a journal that teaches you as you play, with pages for how a plant grows, what goes wrong and what to try. Carrot got the first full page. We keep going back to carrot.",
             "By the third week there was a homestead to put it all on, with a house, a shed, a coop and a build mode to place them."
           ],
-          "img": "../img/devlog/art/art__assets__journal__carrots__carrot_ready.png",
-          "alt": "A painted carrot ready to pull, from the journal.",
+          "img": "../img/devlog/carrot_journal_grid_jul2026.png",
+          "alt": "The carrot from its July journal page, stage by stage: seed, sprout, leaves, ready to pull, gone to seed, spoiled, picked and the bed after harvest.",
           "kind": "Game art",
-          "cap": "Carrot, from its journal page.",
+          "cap": "Carrot from seed to spoiled, from its first journal page.",
           "cut": true
         },
         {
