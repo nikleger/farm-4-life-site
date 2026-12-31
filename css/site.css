@@ -259,3 +259,40 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 .foot-game .game-logo{width:170px}
 .foot-studio .studio-logo{width:140px}
 @media (max-width:760px){.foot-in{gap:22px}}
+
+/* home hero: logo, balanced columns, next-step links */
+.hero-bar{align-items:center}
+.hero-logo{margin:8px 0 6px;line-height:0}
+.hero-logo img{width:300px;height:auto}
+.hero-side .pitch + .pitch{margin-top:14px}
+.hero-links{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 0}
+.hero-links .btn{display:inline-block;padding:9px 18px;border-radius:4px;background:var(--green-dark);color:#f6efe0;text-decoration:none;font-size:18px;border:1.5px solid var(--green-dark)}
+.hero-links .btn.ghost{background:transparent;color:var(--green-dark)}
+.hero-links .btn:hover{filter:brightness(1.1)}
+@media (max-width:760px){.hero-logo img{width:230px}}
+.hero-logo img{width:240px}
+.hero .tagline{font-size:26px;margin-bottom:12px}
+@media (max-width:760px){.hero-logo img{width:210px}}
+.hero .tagline{font-size:24px;text-wrap:balance}
+.hero-logo{margin:14px 0 10px}
+.hero-logo img{width:360px}
+@media (max-width:760px){.hero-logo img{width:280px}}
+.hero-logo{margin-bottom:16px}
+.hero-logo{margin-bottom:8px}
+.hero .tagline{line-height:1.2;margin:0 0 12px}
+.hero-links .btn.ghost{background:var(--green-dark);color:#f6efe0}
+.hero-logo img{width:476px}
+@media (max-width:760px){.hero-logo img{width:280px}}
+.hero-logo{margin-bottom:12px}
+
+/* hero: bottoms aligned, small text links under the right column */
+.hero-bar{align-items:end;row-gap:14px}
+.hero-bar > .hero-links{grid-column:2;display:block;margin:0;font-size:17px;color:var(--green-dark)}
+.hero-bar > .hero-links a{text-decoration:underline}
+.hero-bar > .hero-links span{margin:0 6px;opacity:.6}
+@media (max-width:760px){.hero-bar > .hero-links{grid-column:1}}
+
+.hero-bar > .hero-links.l1{grid-column:1;grid-row:2}
+.hero-bar > .hero-links.l2{grid-column:2;grid-row:2}
+@media (max-width:760px){.hero-bar > .hero-links.l1,.hero-bar > .hero-links.l2{grid-column:1;grid-row:auto}}
+@media (max-width:760px){.hero-bar > .hero-links.l2{margin-top:-6px}}
