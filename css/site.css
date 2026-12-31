@@ -296,3 +296,32 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 .hero-bar > .hero-links.l2{grid-column:2;grid-row:2}
 @media (max-width:760px){.hero-bar > .hero-links.l1,.hero-bar > .hero-links.l2{grid-column:1;grid-row:auto}}
 @media (max-width:760px){.hero-bar > .hero-links.l2{margin-top:-6px}}
+
+/* hero v2: full-width title block, two top-aligned text columns, links on one row */
+.hero-bar.v2{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:start;column-gap:48px;row-gap:12px}
+.hero-bar.v2 .hero-head{grid-column:1 / -1;grid-row:1}
+.hero-bar.v2 .hero-head .tagline{margin-bottom:4px}
+.hero-bar.v2 > .pitch.lead{grid-column:1;grid-row:2;font-size:23px;line-height:1.5;margin:0}
+.hero-bar.v2 > .hero-side{grid-column:2;grid-row:2}
+.hero-bar.v2 > .hero-links.l1{grid-column:1;grid-row:3}
+.hero-bar.v2 > .hero-links.l2{grid-column:2;grid-row:3}
+@media (max-width:760px){
+ .hero-bar.v2{grid-template-columns:1fr}
+ .hero-bar.v2 > *{grid-column:1 !important;grid-row:auto !important}
+ .hero-bar.v2 > .pitch.lead{font-size:20px}
+}
+
+/* hero v3: title block | lead, then two text columns with a link each */
+.hero-bar.v3{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:56px;row-gap:26px;align-items:end}
+.hero-bar.v3 .hero-head{grid-column:1;grid-row:1}
+.hero-bar.v3 .hero-head .tagline{margin-bottom:0}
+.hero-bar.v3 > .pitch.lead{grid-column:2;grid-row:1;font-size:22px;line-height:1.5;margin:0}
+.hero-bar.v3 > .c1{grid-column:1;grid-row:2;align-self:stretch;display:flex;flex-direction:column}
+.hero-bar.v3 > .c2{grid-column:2;grid-row:2;align-self:stretch;display:flex;flex-direction:column}
+.hero-bar.v3 .hero-links{margin:12px 0 0;font-size:17px;margin-top:auto;padding-top:12px}
+.hero-bar.v3 .hero-links a{text-decoration:underline}
+@media (max-width:760px){
+ .hero-bar.v3{grid-template-columns:1fr;row-gap:16px}
+ .hero-bar.v3 > *{grid-column:1 !important;grid-row:auto !important}
+ .hero-bar.v3 > .pitch.lead{font-size:20px}
+}
