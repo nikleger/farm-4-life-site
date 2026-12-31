@@ -232,3 +232,5 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 @media (max-width:760px){ .hero-bar{grid-template-columns:1fr} .three.four{grid-template-columns:repeat(2,minmax(0,1fr))} .logo-slot{font-size:20px} }
 .foot .credit{font-family:var(--title);font-size:22px;margin-bottom:4px}
 .foot a{color:#f6e9cf}
+
+.studio-logo{display:block;width:132px;height:auto;margin:0 0 8px}
