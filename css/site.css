@@ -1,0 +1,234 @@
+/* Farm 4 Life — public site, one shared sheet.
+   Chrome language from the live journal (paper.png at 280px + cream wash, --j-* inks, Patrick Hand / Kalam)
+   and the G42 HUD kit (leather strap, cream + kraft chits, walnut badge, wax seal). Every image is painted
+   game art shown at or below its native size; nothing is upscaled; image-rendering stays smooth (auto). */
+@font-face{font-family:'Patrick Hand';src:url('../fonts/PatrickHand-Regular.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'Kalam';src:url('../fonts/Kalam-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Kalam';src:url('../fonts/Kalam-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+:root{
+  --ink:#3d2f24; --muted:#5c4e40; --earth:#8b6b4a; --border:#c9b89a; --margin:#d4c4a8;
+  --paper:#f4ecd8; --paper-deep:#ebe2cc; --cream:#f7f0e0; --green-dark:#3f5a32; --green-soft:#e4ebda;
+  --wax:#8e1f1c; --wax-dark:#6e1714; --leather-text:#f3e6cc;
+  --hand:'Patrick Hand','Segoe Print','Comic Sans MS',cursive; --title:'Kalam','Patrick Hand',cursive;
+  --t:19px; --t-sm:17px; --t-lg:21px;
+}
+*{box-sizing:border-box}
+html{background:#3a2a20 url('../img/tex/quilt_sashing.jpg') repeat;background-size:512px 512px}
+body{margin:0;font-family:var(--hand);font-size:var(--t);line-height:1.55;color:var(--ink);-webkit-font-smoothing:antialiased}
+img{image-rendering:auto;max-width:100%;height:auto;display:block}
+a{color:var(--green-dark);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid #2f5f8a;outline-offset:3px;border-radius:4px}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;background:var(--cream);padding:8px 14px;z-index:9}
+.skip:focus{left:12px}
+
+/* —— Top: leather strap nav (G42 strap_35 three-slice) —— */
+.strap{max-width:1280px;margin:18px auto 0;padding:0 20px}
+.strap-in{height:62px;display:flex;align-items:center;gap:14px;padding:0 34px;
+  background:url('../img/chrome/strap_35_left.png') left center/auto 62px no-repeat,
+             url('../img/chrome/strap_35_right.png') right center/auto 62px no-repeat,
+             url('../img/chrome/strap_35_mid_tile.png') center/auto 62px repeat-x;
+  background-origin:border-box}
+.strap-in{background-size:auto 62px,auto 62px,auto 62px;background-clip:border-box}
+.strap .mid{margin:0 50px}
+.logo-slot{flex:0 0 auto;display:flex;align-items:center;height:52px;text-decoration:none}
+.logo-slot img{height:52px;width:auto}
+.nav{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0;margin-top:0;margin-bottom:0}
+.nav a{display:block;padding:5px 15px 3px;color:var(--leather-text);text-decoration:none;font-size:20px;line-height:1.3;border:14px solid transparent;border-width:0;border-radius:4px}
+.nav a:hover{text-decoration:underline}
+.nav a[aria-current=page]{color:var(--ink);border:10px solid transparent;border-image:url('../img/chrome/chit_cream_v2.png') 22 fill / 10px round;padding:0 6px}
+.menu{display:none}
+
+/* —— The book: journal paper sheet —— */
+.book{position:relative;max-width:1240px;margin:16px auto 0;padding:52px 64px 56px;
+  background-color:var(--paper-deep);
+  background-image:linear-gradient(180deg,rgba(244,236,216,.55),rgba(235,226,204,.45)),url('../img/tex/paper.png');
+  background-size:auto,280px 280px;border-radius:3px;
+  box-shadow:0 28px 64px rgba(20,14,8,.55),0 0 0 1px rgba(80,55,30,.25)}
+
+h1,h2,h3{font-family:var(--title);font-weight:700;color:var(--ink);line-height:1.15;margin:0}
+h2{font-size:34px} h3{font-size:24px}
+p{margin:0 0 14px}
+.rule{border:0;border-top:1.5px solid rgba(61,47,36,.35);margin:36px 0}
+.lede{font-size:var(--t-lg);color:var(--ink);max-width:62ch}
+.small{font-size:var(--t-sm);color:var(--muted)}
+
+/* kraft tag (resource chit, border-image) */
+.tag{display:inline-block;border:8px solid transparent;border-image:url('../img/chrome/resource_chit_cash.png') 18 fill / 8px round;
+  padding:0 8px;font-size:17px;color:var(--ink);line-height:1.35}
+
+/* page title on the painted nameplate */
+.plate{display:inline-flex;align-items:center;justify-content:center;width:340px;height:108px;padding:0 52px 6px;
+  background:url('../img/chrome/nameplate.png') center/contain no-repeat;font-size:32px;text-align:center;margin:-6px 0 4px -14px}
+.page-head{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;margin-bottom:10px}
+.page-head .lede{margin:0}
+
+/* —— Blank slots (G120) —— */
+.slot{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;
+  border:3px dashed var(--earth);border-radius:6px;background:rgba(247,240,224,.55);color:var(--muted);padding:20px}
+.slot strong{font-family:var(--title);font-size:26px;color:var(--ink)}
+.slot span{font-size:17px;max-width:34ch}
+
+/* —— Home hero —— */
+.hero{display:block}
+.hero h1{font-size:64px;margin:8px 0 6px;letter-spacing:.01em}
+.tagline{font-family:var(--title);font-size:30px;color:var(--green-dark);margin:0 0 16px}
+.pitch{font-size:20px;line-height:1.55;max-width:62ch}
+.hero .pitch{margin:0}
+.hero-art{margin:0 0 22px}
+.hero-art img{width:100%;height:420px;object-fit:cover;object-position:center 40%;border-radius:3px;box-shadow:0 12px 28px rgba(40,25,10,.28)}
+.hero-bar{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.75fr);gap:36px;align-items:end}
+.hero-bar .join{margin-top:0}
+
+/* —— Join the list form (MailerLite free embed, styled) —— */
+.join{margin-top:18px;max-width:560px}
+.join .row{display:flex;gap:12px;align-items:center}
+.field{flex:1 1 auto;display:flex;border:12px solid transparent;border-image:url('../img/chrome/weather_tag.png') 22 fill / 12px round}
+.field input{flex:1;min-width:0;border:0;background:transparent;font-family:var(--hand);font-size:20px;color:var(--ink);padding:3px 6px}
+.field input::placeholder{color:#6b5a48}
+.cta{display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;font-family:var(--title);font-weight:700;font-size:22px;
+  color:#fff7ea;background:var(--wax);padding:9px 22px 9px 10px;border-radius:30px;box-shadow:0 3px 0 var(--wax-dark),0 6px 14px rgba(60,20,10,.28);white-space:nowrap}
+.cta img{width:40px;height:40px}
+.cta:hover{background:#a1241f}
+.join .fine{font-size:17px;color:var(--muted);margin:8px 0 0}
+.join .done{font-size:17px;color:var(--green-dark);margin:2px 0 0}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:6px 0 0;padding:0;list-style:none}
+.pillars li{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:start}
+.pillars img{width:48px;height:auto;margin-top:4px}
+.pillars b{font-family:var(--title);font-size:24px;display:block}
+
+/* quiet link row: journal tabs */
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none;padding:0;margin:0;align-items:stretch}
+.tabs li{display:flex}
+.tabs a{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;flex:1;text-decoration:none;color:var(--ink);
+  border:12px solid transparent;border-image:url('../img/chrome/chit_cream_v2.png') 24 fill / 12px round;padding:6px 8px}
+.tabs a:hover b{text-decoration:underline}
+.tabs .thumb{width:96px;height:72px;display:flex;align-items:center;justify-content:center}
+.tabs .thumb img{max-height:72px;width:auto}
+.tabs b{font-family:var(--title);font-size:24px;display:block}
+.tabs span{font-size:17px;color:var(--muted)}
+
+/* figures */
+figure{margin:0}
+figcaption{font-size:17px;color:var(--muted);margin-top:8px}
+figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1.5px solid var(--margin)}
+.still{background:var(--cream);padding:10px;border:1px solid var(--border);box-shadow:0 8px 22px rgba(40,25,10,.22)}
+.wide-still{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:36px;align-items:center}
+
+/* —— Lanes + cards (features / roadmap) —— */
+.jump{display:flex;gap:16px;flex-wrap:wrap;list-style:none;padding:0;margin:20px 0 8px}
+.jump a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-size:20px;
+  border:10px solid transparent;border-image:url('../img/chrome/chit_cream_v2.png') 22 fill / 10px round;padding:0 10px 0 4px}
+.jump img{height:32px;width:auto}
+.badge{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;
+  background:url('../img/chrome/count_badge_walnut.png') center/32px 32px no-repeat;color:#fff4e0;font-family:var(--title);font-weight:700;font-size:16px;line-height:1}
+.lane{margin-top:40px}
+.lane-h{display:flex;align-items:center;gap:14px;border-bottom:1.5px solid rgba(61,47,36,.35);padding-bottom:8px;margin-bottom:6px}
+.lane-h img{height:36px;width:auto}
+.lane-h .lede{margin:0 0 0 auto;font-size:18px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:18px 0 0}
+.card{background:rgba(247,240,224,.82);border:1px solid var(--border);border-radius:4px;box-shadow:0 2px 0 rgba(80,55,30,.12);display:flex;flex-direction:column}
+.card .frame{height:150px;display:flex;align-items:center;justify-content:center;padding:12px;border-bottom:1px dashed var(--margin);background:rgba(235,226,204,.6)}
+.card .frame img{max-height:126px;width:auto;max-width:100%;object-fit:contain}
+.card .frame.photo{padding:0}
+.card .frame.photo img{width:100%;height:150px;max-height:none;object-fit:cover}
+.card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .t{font-family:var(--title);font-weight:700;font-size:21px;line-height:1.2}
+.card .b{font-size:17px;line-height:1.45;color:var(--ink)}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:8px;padding-top:4px}
+.card .meta .st{height:26px;width:auto}
+.card .meta .pi{height:22px;width:auto;opacity:.9}
+.card.noimg{border-top:5px solid var(--margin)}
+.foot-note{font-size:20px;margin-top:34px}
+
+/* release notes (hang off roadmap) */
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 36px;list-style:none;padding:0;margin:14px 0 0}
+.notes li{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:8px 0;border-bottom:1px dashed var(--margin)}
+.notes .when{color:var(--muted);font-size:17px}
+
+/* —— Devlog —— */
+.post{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start;padding:34px 0;border-top:1.5px solid rgba(61,47,36,.3)}
+.post:first-of-type{border-top:0}
+.post h2{font-size:32px;margin:10px 0 12px}
+.post .still img{width:100%}
+.post .still img + img{margin-top:12px}
+.post .still img.cut{width:auto;max-width:100%;max-height:320px;margin-left:auto;margin-right:auto;background:rgba(235,226,204,.7)}
+.post.lead{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.post.sprite .still{display:flex;align-items:center;justify-content:center;background:rgba(235,226,204,.7);min-height:300px}
+.post.sprite .still img{width:auto;max-width:100%}
+.post.words{grid-template-columns:minmax(0,1fr)}
+.month{font-family:var(--title);font-weight:700;font-size:28px;margin:28px 0 0;padding-top:18px;border-top:1.5px solid rgba(61,47,36,.35)}
+.month:first-of-type{border-top:0;padding-top:0}
+.kind{display:inline-block;font-size:16px;padding:0 8px;border:1.5px solid var(--earth);border-radius:3px;color:var(--ink);margin-right:6px}
+
+/* —— Press kit —— */
+.facts{width:100%;border-collapse:collapse;font-size:19px}
+.facts th{text-align:left;font-family:var(--title);font-weight:700;width:220px;padding:10px 12px;vertical-align:top;color:var(--ink)}
+.facts td{padding:10px 12px}
+.facts tr{border-bottom:1px dashed var(--margin)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.press-slots .slot{height:240px}
+.contact{font-size:20px}
+
+/* —— Footer —— */
+.foot{max-width:1240px;margin:0 auto;padding:34px 24px 44px;color:var(--leather-text)}
+.foot-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+.foot h2{color:var(--leather-text);font-size:30px;margin-bottom:6px}
+.foot p{color:#eadcc0}
+.foot .join{margin-top:6px}
+.foot .join .fine,.foot .join .done{color:#e6d6b6}
+.foot-line{margin-top:22px;padding-top:14px;border-top:1px solid rgba(243,230,204,.3);font-size:18px;color:#eadcc0}
+.foot-line a{color:#f6e9cf}
+
+/* —— Mobile (390) —— */
+@media (max-width:760px){
+  :root{--t:18px;--t-lg:19px}
+  .strap{padding:0 8px;margin-top:10px}
+  .strap-in{height:56px;padding:0 22px;gap:8px;background-size:auto 56px,auto 56px,auto 56px}
+  .logo-slot{height:40px}
+  .logo-slot img{height:40px}
+  .nav{display:none}
+  .menu{display:block;margin-left:auto}
+  .menu summary{list-style:none;cursor:pointer;color:var(--ink);font-size:19px;border:9px solid transparent;border-image:url('../img/chrome/chit_cream_v2.png') 22 fill / 9px round;padding:0 8px}
+  .menu summary::-webkit-details-marker{display:none}
+  .book{margin:10px 8px 0;padding:26px 20px 34px}
+  .hero-art img{height:220px}
+  .hero-bar{grid-template-columns:1fr;gap:18px}
+  .hero h1{font-size:50px;margin-top:8px}
+  .tagline{font-size:24px;margin-bottom:12px}
+  .pitch{font-size:18px}
+  .hero .slot{height:200px;margin-top:0}
+  .join .row{flex-direction:column;align-items:stretch}
+  .cta{justify-content:center}
+  .pillars,.tabs,.cards,.notes,.two,.three,.wide-still,.post,.post.lead,.foot-in{grid-template-columns:1fr}
+  .plate{width:330px;height:105px;font-size:30px;margin-left:-10px}
+  .page-head{grid-template-columns:1fr}
+  .foot{padding:28px 18px 36px}
+}
+
+/* —— fixes after first render —— */
+.strap-in nav{margin-left:auto}
+.logo-slot{text-decoration:none}
+.nav a{font-size:21px}
+.post.sprite .still{flex-direction:column}
+.post.sprite figcaption{align-self:stretch}
+@media (max-width:760px){ .strap-in nav{display:none} }
+
+/* —— v2 (plan v2 copy rules; look unchanged) —— */
+.hold{font-size:17px;color:var(--muted);border-left:3px solid var(--margin);padding-left:12px;max-width:60ch}
+.card .upd{font-size:17px;color:var(--green-dark)}
+.notes-h{font-size:22px;margin:18px 0 0}
+/* —— credits —— */
+.hero-bar{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:start}
+.logo-slot{gap:12px;color:#f6e9cf;font-family:var(--title);font-weight:700;font-size:24px;white-space:nowrap}
+.logo-slot img{height:40px}
+.logo-card{display:grid;place-items:center}
+.logo-card img{width:240px;height:240px}
+.three.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:760px){ .hero-bar{grid-template-columns:1fr} .three.four{grid-template-columns:repeat(2,minmax(0,1fr))} .logo-slot{font-size:20px} }
+.foot .credit{font-family:var(--title);font-size:22px;margin-bottom:4px}
+.foot a{color:#f6e9cf}
