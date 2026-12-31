@@ -83,7 +83,7 @@ function kindOf(el) {
   if (/^h[1-4]$/.test(el.name)) return 'heading';
   if (el.name === 'figcaption') return 'caption';
   if (el.name === 'td') return 'text';
-  if (el.name === 'span' && (has(el, 't') || has(el, 'b')) && el.parents.some((p) => has(p, 'card'))) return 'card';
+  if (el.name === 'span' && ['t', 'b', 'i'].some((c) => has(el, c)) && el.parents.some((p) => has(p, 'card'))) return 'card';
   if (el.name === 'div' && el.parents.some((p) => has(p, 'pillars'))) return 'card';
   if (el.name === 'span' && el.parents.some((p) => has(p, 'notes'))) return 'text';
   return null;

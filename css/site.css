@@ -341,3 +341,80 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 .cards.sys .card .frame.photo{position:relative;overflow:hidden}
 .cards.sys .card .frame.photo img{position:absolute;inset:0;width:100%;height:100%;min-height:0;object-fit:cover}
 .cards.sys .card .frame.photo img{max-height:none}
+.plate{padding-bottom:16px}
+@media (max-width:760px){.plate{padding-bottom:15px}}
+
+/* strap: the game wordmark instead of the icon + typed name */
+.logo-slot img.strap-wordmark{height:auto;width:190px}
+@media (max-width:760px){.logo-slot img.strap-wordmark{width:150px}}
+.logo-slot{margin-left:10px}
+@media (max-width:760px){.logo-slot{margin-left:6px}}
+
+/* footer v3: logo + tagline | site links | studio */
+.foot-in.foot3{grid-template-columns:minmax(0,1.2fr) auto minmax(0,1fr);align-items:center;gap:56px}
+.foot3 .foot-game .game-logo{width:250px;margin-bottom:12px}
+.foot3 .foot-game p{font-size:19px}
+.foot-nav{display:grid;grid-template-columns:repeat(2,auto);gap:8px 36px;font-size:18px}
+.foot-nav a{color:#f3e6cc;text-decoration:none}
+.foot-nav a:hover{text-decoration:underline}
+.foot3 .foot-studio{text-align:right}
+.foot3 .foot-studio .studio-logo{width:150px;margin:0 0 10px auto}
+.foot .foot3 .foot-studio .credit{font-size:17px}
+.foot3 .foot-studio p{font-size:17px}
+.foot-line{text-align:center;font-size:16px;opacity:.85}
+@media (max-width:760px){.foot-in.foot3{grid-template-columns:1fr;gap:24px}.foot3 .foot-studio{text-align:left}.foot3 .foot-studio .studio-logo{margin-left:0}.foot3 .foot-game .game-logo{width:210px}.foot-nav{grid-template-columns:repeat(3,auto);justify-content:start}.foot-line{text-align:left}}
+
+/* footer v4: two columns, links on one line underneath */
+.foot-in.foot3{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.foot3 .foot-game .game-logo{width:260px;margin-bottom:12px}
+.foot3 .foot-game p{font-size:19px;margin:0}
+.foot3 .foot-studio .studio-logo{width:132px;margin:0 0 10px auto}
+.foot .foot3 .foot-studio .credit{font-size:19px;margin:0 0 2px}
+.foot3 .foot-studio p{font-size:19px;margin:0}
+.foot-nav{display:block;text-align:center;margin:26px 0 0;padding-top:16px;border-top:1px solid rgba(243,230,204,.3);font-size:18px}
+.foot-nav a{color:#f3e6cc;text-decoration:none;margin:0 4px}
+.foot-nav span{opacity:.5;margin:0 6px}
+.foot-line{margin-top:10px;padding-top:0;border-top:0;text-align:center}
+@media (max-width:760px){.foot-in.foot3{grid-template-columns:1fr;gap:22px}.foot3 .foot-game .game-logo{width:220px}.foot-nav{text-align:left;font-size:17px}.foot-nav a{margin:0}.foot-line{text-align:left}}
+.foot3 .foot-game .game-logo{width:282px}
+@media (max-width:760px){.foot3 .foot-game .game-logo{width:260px}.foot3 .foot-game p{font-size:17.5px}}
+@media (max-width:760px){.foot3 .foot-studio .studio-logo{margin-left:0;margin-right:auto}}
+.foot3 .foot-studio .credit a{color:#f6e9cf;text-decoration:underline;text-underline-offset:3px}
+.foot3 .foot-studio .studio-logo{width:176px;margin:0 0 8px auto}
+.foot .foot3 .foot-studio .credit{font-size:15px;opacity:.9}
+@media (max-width:760px){.foot3 .foot-studio .studio-logo{width:150px;margin-left:0}}
+/* footer v5: logos share a bottom line, tagline and byline share a baseline */
+.foot-in.foot3{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;row-gap:12px;align-items:end}
+.foot3 .foot-game,.foot3 .foot-studio{display:contents}
+.foot3 .foot-game > a{grid-column:1;grid-row:1;align-self:end;line-height:0}
+.foot3 .foot-game > p{grid-column:1;grid-row:2;align-self:baseline}
+.foot3 .foot-studio > .studio-logo{grid-column:2;grid-row:1;align-self:end;justify-self:end;margin:0}
+.foot3 .foot-studio > .credit{grid-column:2;grid-row:2;align-self:baseline;justify-self:end;margin:0}
+.foot3 .foot-game .game-logo{margin-bottom:0}
+@media (max-width:760px){
+ .foot-in.foot3{grid-template-columns:1fr;grid-template-rows:none;row-gap:10px}
+ .foot3 .foot-game > a,.foot3 .foot-game > p,.foot3 .foot-studio > .studio-logo,.foot3 .foot-studio > .credit{grid-column:1;grid-row:auto;justify-self:start}
+ .foot3 .foot-studio > .studio-logo{margin-top:16px}
+}
+/* footer v6: game | studio logo on top; links left + byline right on one row; copyright left */
+.foot-in.foot3{grid-template-columns:1fr auto;grid-template-rows:auto auto;row-gap:12px;align-items:end}
+.foot3 .foot-studio > .studio-logo{grid-column:2;grid-row:1 / span 2;align-self:center;justify-self:end;width:176px;margin:0}
+.foot-row{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-top:26px;padding-top:16px;border-top:1px solid rgba(243,230,204,.3)}
+.foot-row .foot-nav{margin:0;padding:0;border:0;text-align:left;font-size:18px}
+.foot-row .foot-nav a:first-child{margin-left:0}
+.foot-row .credit{margin:0;font-size:15px;color:#eadcc0;opacity:.9;font-family:inherit}
+.foot-row .credit a{color:#f6e9cf;text-decoration:underline;text-underline-offset:3px}
+.foot-line{text-align:left;margin-top:10px}
+@media (max-width:760px){
+ .foot-in.foot3{grid-template-columns:1fr}
+ .foot3 .foot-studio > .studio-logo{grid-column:1;grid-row:auto;justify-self:start;width:150px;margin-top:16px}
+ .foot-row{flex-direction:column;gap:10px}
+}
+.foot-line{text-align:right;margin-top:6px;font-size:14px}
+@media (max-width:760px){.foot-line{text-align:left}}
+/* mailing-list line under the links, copyright on the same row at the right */
+.foot{position:relative}
+.foot-join{margin:8px 0 0;font-size:15px;color:#eadcc0}
+.foot-join a{color:#f6e9cf;text-decoration:underline;text-underline-offset:3px}
+.foot-join + .foot-line{margin-top:-21px}
+@media (max-width:760px){.foot-join + .foot-line{margin-top:8px}}
