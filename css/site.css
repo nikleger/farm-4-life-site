@@ -438,3 +438,16 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 .logo-slot img.strap-wordmark{width:168px}
 .logo-slot{margin-left:36px}
 @media (max-width:760px){.logo-slot img.strap-wordmark{width:136px}.logo-slot{margin-left:22px}}
+/* lane colours: in playtesting green, upcoming amber, later slate */
+:root{--c-now:#4f7a34;--c-next:#b9832a;--c-later:#5d6f86}
+#now .badge,.jump a[href$="#now"] .badge{background:var(--c-now);border-radius:50%;box-shadow:0 0 0 2px #d9b77a}
+#next .badge,.jump a[href$="#next"] .badge{background:var(--c-next);border-radius:50%;box-shadow:0 0 0 2px #d9b77a}
+#later .badge,.jump a[href$="#later"] .badge{background:var(--c-later);border-radius:50%;box-shadow:0 0 0 2px #d9b77a}
+#now .card{border-top:4px solid var(--c-now)}
+#next .card{border-top:4px solid var(--c-next)}
+#later .card{border-top:4px solid var(--c-later)}
+#next .card .tag{color:#7a5214}
+#later .card .tag{color:#3e4d60}
+.post .still .chips-h{margin:14px 4px 6px;font-family:var(--title);font-size:17px;color:#5a4330}
+.post .still .chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 4px 4px;padding:0}
+.post .still .chips li{display:inline-block;border:8px solid transparent;border-image:url('../img/chrome/resource_chit_cash.png') 18 fill / 8px round;padding:0 6px;font-size:15px;line-height:1.5;color:#3a2a1c}

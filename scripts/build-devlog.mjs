@@ -29,7 +29,7 @@ for (const month of data.months) {
   parts.push(`<h2 class="month" id="${month.id}">${esc(month.label)}</h2>`);
   for (const post of month.posts) {
     const pic = post.img
-      ? `<figure class="still"><img src="${post.img}" alt="${clean(post.alt || '')}"${post.cut ? ' class="cut"' : ''} loading="lazy"><figcaption><span class="kind">${esc(post.kind || 'Game art')}</span>${clean(post.cap || '')}</figcaption></figure>`
+      ? `<figure class="still"><img src="${post.img}" alt="${clean(post.alt || '')}"${post.cut ? ' class="cut"' : ''} loading="lazy"><figcaption><span class="kind">${esc(post.kind || 'Game art')}</span>${clean(post.cap || '')}</figcaption>${post.chips ? `<p class="chips-h">${esc(post.chipsLabel || '')}</p><ul class="chips">${post.chips.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}</figure>`
       : '';
     const cls = ['post', post.img ? '' : 'words', post.cut ? 'sprite' : '', post.letter ? 'letter' : ''].filter(Boolean).join(' ');
     const body = post.body.map((p) => `<p>${clean(p)}</p>`).join('');

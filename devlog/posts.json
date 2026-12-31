@@ -61,10 +61,10 @@
             "Every plant in the journal is open to you from day one. Nobody locks the knowledge away. What gets better with practice is you: how far off you spot a patch, which clues you notice, what you think to cook with a find, and how sure you are it's safe to eat.",
             "Each level hands you one perk on its own, and lets you pick another from the few it opens. Safety plays differently by mode. On cozy, a bad pick is an inconvenience and a joke at your expense. On homestead, it's as unforgiving as real life, and that's what saves are for."
           ],
-          "img": "../img/cards/foraging_stamps.jpg",
-          "alt": "The Forage page of the field journal: foraging stamps level by level, from Close to the ground up to Well versed, with the stamp tray below.",
+          "img": "../img/cards/forage_skill_tree_v13.jpg",
+          "alt": "The Forage page of the field journal: nine levels from Curious Nose to Walking Field Guide, each with one stamp that comes with the level and two to choose from, and the Hedgerow tea perk open on the right.",
           "kind": "Game art",
-          "cap": "The foraging stamps in the field journal. Each level gives one stamp and opens two more to choose from."
+          "cap": "Nine levels, from Curious Nose to Walking Field Guide. Pencil means found but not chosen."
         },
         {
           "id": "the-journal-gets-real-tabs",
@@ -382,7 +382,7 @@
           "date": "The team",
           "title": "Who's building Farm 4 Life",
           "body": [
-            "FractiousChimp directs the game. He calls himself a non-technical product manager, and he started building it at the beginning of July 2026. A lot of what the game teaches comes from real life with animals and a garden on tired land.",
+            "FractiousChimp directs the studio. Avid gamer and hobby farmer with more than a decade as a product manager, he started shipping Farm 4 Life in July 2026. A lot of what the game teaches comes from real life with animals and a garden on tired land.",
             "The rest of the team is a crew of Grok agents. Each one owns an area: art, code, plants, testing, planning. FractiousChimp makes every final call."
           ],
           "img": "../img/devlog/journal/farmer_0_summer.png",
@@ -400,13 +400,32 @@
             "I've been a gamer all my life. We grew up with Pong, ColecoVision, Atari and Nintendo, and later King's Quest and SimCity, and right out of high school we dreamt of building games of our own. By then the industry had grown from two people in a garage to teams of two hundred, and it felt out of reach.",
             "I kept watching. When AI coding tools got good enough this year, I paid close attention from March to June and dove in at the beginning of July.",
             "My family has dreamt of a homestead for almost twenty years. We got out of downtown, rescued more animals than we can count, and raised chickens, rabbits, goats and quails. We've been learning about heritage breeds, horses, permaculture and growing a kitchen garden on tired land.",
-            "I wanted a game where I could learn more and find other families who want to get back to the land. A lot of the lessons in it come from real life: rescuing birds and raccoons, and dealing with the wildlife that eats your crops. If the game makes a few players want to try it for real, that would be the best outcome I can think of.",
+            "Inspired by the journey of John and Molly Chester in The Biggest Little Farm, after rejoicing in the delightful Stardew Valley from the legendary ConcernedApe, and hot on the heels of Coral Island and Fields of Mistria, I dreamt of a game where I could learn more and find other families who want to get back to the land.",
+            "I wanted to know what can be foraged around here, for food or for medicine. What should a family grow to thrive on a homestead? How can you rebuild soil and the ecosystem? What would that look like around where I live? What livestock should we raise?",
+            "How can we make ends meet? What streams of income should we consider? What skills should we build? What tools do we need? How do we keep our autonomy as high as possible and our dependence on industry low?",
+            "How do we go back to traditional regenerative methods? What can Indigenous peoples teach us? What can we learn from Japan and other cultures with ingenious traditional timber architecture? What healthy food can we produce for our community? Which other farmers can we band together with? Which local experts can teach and inspire us?",
+            "A lot of the lessons in it come from real life: rescuing birds and raccoons, and dealing with the wildlife that eats your crops. If the game makes a few players want to try the real thing and reconnect with the land, that would be the best outcome I can think of.",
             "So I built a team of agents and started making a farm game about growing your own food and looking after land, even on a small plot. This page follows that, week by week."
           ],
           "img": "../img/devlog/devlog_001_childhood_dracula_unleashed.webp",
           "alt": "An old computer game on a vintage monitor.",
           "kind": "Photo",
-          "cap": "Where it started."
+          "cap": "Where it started.",
+          "chipsLabel": "Played, loved, learned from",
+          "chips": [
+            "Pong",
+            "Atari",
+            "ColecoVision",
+            "Nintendo",
+            "King's Quest",
+            "SimCity",
+            "Dracula Unleashed",
+            "Harvest Moon",
+            "Stardew Valley",
+            "Coral Island",
+            "Fields of Mistria",
+            "The Biggest Little Farm"
+          ]
         }
       ]
     }
