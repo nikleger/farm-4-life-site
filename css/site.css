@@ -418,3 +418,13 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 .foot-join a{color:#f6e9cf;text-decoration:underline;text-underline-offset:3px}
 .foot-join + .foot-line{margin-top:-21px}
 @media (max-width:760px){.foot-join + .foot-line{margin-top:8px}}
+.logo-slot{margin-left:24px}
+@media (max-width:760px){.logo-slot{margin-left:14px}}
+@media (max-width:760px){.hero .tagline{font-size:min(24px,calc((100vw - 60px) / 20.5));white-space:nowrap;text-wrap:nowrap}.hero-logo img{width:min(476px,calc(100vw - 60px))}}
+@media (max-width:760px){.hero .tagline{font-size:min(24px,calc((100vw - 60px) / 17.9))}}
+.page-head .lede{font-size:25px;line-height:1.35;max-width:720px;margin:0}
+@media (max-width:760px){.page-head .lede{font-size:20px}}
+.page-head .lede.fit{font-size:min(29px,calc((100vw - 520px) / 26));white-space:nowrap;max-width:none}
+@media (max-width:760px){.page-head .lede.fit{font-size:20px;white-space:normal}}
+.page-head .lede.fit{font-size:min(40px,calc((100vw - 520px) / 19));white-space:normal;text-wrap:balance;line-height:1.2;max-width:none}
+@media (max-width:760px){.page-head .lede.fit{font-size:22px}}
