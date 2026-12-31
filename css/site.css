@@ -325,3 +325,19 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
  .hero-bar.v3 > *{grid-column:1 !important;grid-row:auto !important}
  .hero-bar.v3 > .pitch.lead{font-size:20px}
 }
+
+/* system cards: two per row, a short list of what each covers */
+.cards.sys{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.cards.sys .card{flex-direction:row}
+.cards.sys .card .frame{width:42%;height:auto;min-height:220px;flex:none;border-bottom:0;border-right:1px dashed var(--margin)}
+.cards.sys .card .frame img{max-height:180px}
+.cards.sys .card .frame.photo img{height:100%;min-height:220px}
+.cards.sys .card .t{font-size:23px}
+.cards.sys .incl{display:flex;flex-direction:column;gap:3px;margin:4px 0 2px;padding:0}
+.cards.sys .incl .i{font-size:16px;line-height:1.35;padding-left:16px;position:relative;color:var(--ink)}
+.cards.sys .incl .i:before{content:"";position:absolute;left:3px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--green-dark);opacity:.7}
+@media (max-width:980px){.cards.sys{grid-template-columns:1fr}}
+@media (max-width:560px){.cards.sys .card{flex-direction:column}.cards.sys .card .frame{width:auto;min-height:180px;border-right:0;border-bottom:1px dashed var(--margin)}.cards.sys .card .frame.photo img{min-height:180px;height:180px}}
+.cards.sys .card .frame.photo{position:relative;overflow:hidden}
+.cards.sys .card .frame.photo img{position:absolute;inset:0;width:100%;height:100%;min-height:0;object-fit:cover}
+.cards.sys .card .frame.photo img{max-height:none}

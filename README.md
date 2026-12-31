@@ -18,6 +18,8 @@ Look at the site on this computer:
 node scripts/serve.mjs
 ```
 
+That also turns on the text editor: open http://127.0.0.1:5177/, press Edit, change the words, then Save (or Ctrl+S). It writes into the page files, and into `devlog/posts.json` for devlog posts. The public site loads the same script but never shows it.
+
 Check links, page weight, and that no personal name or draft note is left in the pages:
 
 ```

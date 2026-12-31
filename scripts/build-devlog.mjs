@@ -75,6 +75,7 @@ ${parts.join('\n')}
 </div>
 <p class="foot-line">In studio playtesting, not public yet · <a href="../about/">About</a> · <a href="../press/">Press kit</a></p>
 </footer>
+<script src="../js/site-edit.js" defer></script>
 </body>
 </html>
 `;
