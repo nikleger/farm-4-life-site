@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { findPrivateName } from './private-names.mjs';
+import { findPrivateName, hasPrivateTown } from './private-names.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const pages = [
@@ -25,7 +25,7 @@ const DOC_BUDGET = 400_000;
 const PAGE_BUDGET = 7_000_000;
 
 /** Never on a public page. */
-const NOT_PUBLIC = [/MOCK NOTE/, /class="mock/, /class="placeholder/, /mailerlite/i, /saint-philippe|candiac|qu[eé]bec/i];
+const NOT_PUBLIC = [/MOCK NOTE/, /class="mock/, /class="placeholder/, /mailerlite/i, /qu[eé]bec/i];
 
 function read(rel) {
   return fs.readFileSync(path.join(root, rel), 'utf8');
@@ -86,6 +86,7 @@ for (const page of pages) {
     if (hit) problems.push(`${page} still says "${hit[0]}"`);
   }
   if (findPrivateName(html)) problems.push(`${page} has a private name on it`);
+  if (hasPrivateTown(html)) problems.push(`${page} names a private town`);
   let cssBytes = 0;
   const seen = new Set();
   for (const href of attrs(html, 'href')) {

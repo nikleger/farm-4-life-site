@@ -9,7 +9,7 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { useHandle } from './private-names.mjs';
+import { hideTown, useHandle } from './private-names.mjs';
 
 const site = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const wiki = path.resolve(site, '..', 'farm-4-life-journal', 'public', 'wiki');
@@ -55,12 +55,8 @@ const pictured = {
 };
 
 function placeName(text) {
-  return text
-    .replaceAll('Candiac', 'Saint-Philippe')
-    // The site names no places.
-    .replaceAll(' at Saint-Philippe', '')
-    .replaceAll(' to Saint-Philippe', ' to a new home town')
-    .replaceAll(' in Saint-Philippe', ' in the farm’s home town')
+  // The site names no places.
+  return hideTown(text)
     .replaceAll('real Quebec ', 'real store ')
     .replaceAll('Quebec shelves', 'real store shelves')
     .replace(/<a\b[^>]*>([\s\S]*?)<\/a>/g, '$1');
