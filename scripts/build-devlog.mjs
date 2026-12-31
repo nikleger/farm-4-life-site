@@ -48,8 +48,8 @@ const page = `<!doctype html>
 <meta property="og:site_name" content="Farm 4 Life">
 <meta property="og:title" content="Devlog · Farm 4 Life">
 <meta property="og:description" content="Notes from the making of Farm 4 Life, a cozy pixel regenerative farming game being playtested in the studio.">
-<meta property="og:url" content="https://nikleger.github.io/farm-4-life-site/devlog/">
-<meta property="og:image" content="https://nikleger.github.io/farm-4-life-site/img/hero/share_1200x630.jpg">
+<meta property="og:url" content="https://farm4.life/devlog/">
+<meta property="og:image" content="https://farm4.life/img/hero/share_1200x630.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Farm 4 Life farmyard in low sun, with the cottage, the well and the creek.">
