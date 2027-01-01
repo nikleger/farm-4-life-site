@@ -457,3 +457,5 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 .ratrace img{display:block;width:100%;height:auto}
 .ratrace figcaption{font-size:16px;margin-top:6px;text-align:center}
 @media (max-width:760px){.ratrace ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ratrace ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:760px){.ratrace ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
