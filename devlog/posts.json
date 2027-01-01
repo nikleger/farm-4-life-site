@@ -10,8 +10,8 @@
           "date": "30 December 2026",
           "title": "A name on the door",
           "body": [
-            "The studio needed a name, and so did the person running it. After a few rounds of names so bad we won't repeat them, FractiousChimp stuck.",
-            "What's more befitting than Cartload Studios for a group of digital monkeys led by a FractiousChimp, toiling to help you heal the soil and haul the harvest bounty home?"
+            "As we start to get a little bit more public presence, the studio needed a name and its director an appropriate handle.",
+            "As an homage to the legendary ConcernedApe, what’s more befitting than Cartload Studios for a group of digital monkeys led by a FractiousChimp, toiling to help you heal the soil and haul the harvest bounty home?"
           ]
         },
         {
@@ -408,15 +408,39 @@
             "So I built a team of agents and started making a farm game about growing your own food and looking after land, even on a small plot. This page follows that, week by week."
           ],
           "chipsLabel": "The cozy farming hall of fame",
-          "chips": [
-            "Stardew Valley",
-            "Coral Island",
-            "Fields of Mistria",
-            "Roots of Pacha",
-            "Sun Haven",
-            "Palia",
-            "Story of Seasons",
-            "The Biggest Little Farm"
+          "hof": [
+            {
+              "img": "../img/hof/stardew_valley.jpg",
+              "name": "Stardew Valley"
+            },
+            {
+              "img": "../img/hof/coral_island.jpg",
+              "name": "Coral Island"
+            },
+            {
+              "img": "../img/hof/fields_of_mistria.jpg",
+              "name": "Fields of Mistria"
+            },
+            {
+              "img": "../img/hof/roots_of_pacha.jpg",
+              "name": "Roots of Pacha"
+            },
+            {
+              "img": "../img/hof/sun_haven.jpg",
+              "name": "Sun Haven"
+            },
+            {
+              "img": "../img/hof/palia.jpg",
+              "name": "Palia"
+            },
+            {
+              "img": "../img/hof/story_of_seasons.jpg",
+              "name": "Story of Seasons"
+            },
+            {
+              "img": "../img/hof/biggest_little_farm_wide.jpg",
+              "name": "The Biggest Little Farm"
+            }
           ]
         }
       ]

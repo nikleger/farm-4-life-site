@@ -461,3 +461,11 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 @media (max-width:760px){.ratrace ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .post .still.chipsonly{align-self:start;padding:14px 12px}
 .post .still.chipsonly .chips-h{margin-top:0}
+.post .still.hof{align-self:start;padding:14px 12px}
+.post .still.hof .chips-h{margin-top:0}
+.hof-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.hof-grid li{background:#f7f0e0;padding:5px 5px 4px;box-shadow:0 1px 5px rgba(60,40,20,.18)}
+.hof-grid img{display:block;width:100%;height:auto;aspect-ratio:460/215;object-fit:cover}
+.hof-grid span{display:block;text-align:center;font-size:14px;margin-top:4px;color:#3a2a1c}
+.ratrace ul{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:760px){.ratrace ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
