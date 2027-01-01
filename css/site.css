@@ -451,3 +451,9 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 .post .still .chips-h{margin:14px 4px 6px;font-family:var(--title);font-size:17px;color:#5a4330}
 .post .still .chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 4px 4px;padding:0}
 .post .still .chips li{display:inline-block;border:8px solid transparent;border-image:url('../img/chrome/resource_chit_cash.png') 18 fill / 8px round;padding:0 6px;font-size:15px;line-height:1.5;color:#3a2a1c}
+.ratrace h2{margin:0 0 14px}
+.ratrace ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ratrace figure{margin:0;background:#f7f0e0;padding:8px 8px 6px;box-shadow:0 2px 8px rgba(60,40,20,.15)}
+.ratrace img{display:block;width:100%;height:auto}
+.ratrace figcaption{font-size:16px;margin-top:6px;text-align:center}
+@media (max-width:760px){.ratrace ul{grid-template-columns:repeat(2,minmax(0,1fr))}}

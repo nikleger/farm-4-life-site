@@ -22,10 +22,10 @@
             "The fix landed the same week. We ran the nine rooms forward and left them alone. The old paddock and the tired corn ground went to weeds, then to meadow, then to young woods, on our plant lead's real succession rules. Ten years, a hundred, a thousand. The engine that did it now lives in the game itself.",
             "The same week, foraging started paying out: every clue you read and every plant you name earns points toward the next stamp. The farmer finally walks the row while she plants it, instead of sowing it from across the bed. And a felled tree now waits until it hits the ground before leaving a log."
           ],
-          "img": "../img/devlog/nine_rooms_year1000_before_after.jpg",
-          "alt": "The nine rooms side by side after a thousand simulated years: on the left, before the fix, with wide bare paddocks; on the right, after, grown back into woods.",
+          "img": "../img/devlog/nine_rooms_year1_year100.jpg",
+          "alt": "The nine rooms from above: tired, bare fields in year one on the left, and the same rooms grown back green with meadow and young woods a hundred years on, on the right.",
           "kind": "Screenshot",
-          "cap": "The nine rooms a thousand years on. Before the fix, bare paddocks. After, woods."
+          "cap": "The nine rooms in year one, and a hundred years on."
         },
         {
           "id": "ten-years-of-bare-ground",
@@ -71,13 +71,13 @@
           "date": "December 2026",
           "title": "The journal gets real tabs",
           "body": [
-            "The field journal had tabs that looked like buttons, wide and roomy. FractiousChimp pointed out that real tabs barely stick out at all. Our interface designer painted a new rail of slim paper tabs down the edge of the book, and the Forage section picked up tabs of its own.",
+            "The field journal had tabs that looked like buttons. It took a few rounds this month, but our interface designer landed on a rail of ten paper tabs down the edge of the book, each with its own inked icon, from Overview and Farm to Badges, Guide and Lexicon.",
             "Each wild plant now has a proper page: a polaroid from the field camera, a pressed sprig, pencil sketches of the leaf and flower, and an envelope of seeds. The raspberry page is the one we keep opening."
           ],
-          "img": "../img/stills/journal_entry.jpg",
-          "alt": "A field journal page for wild raspberry with a polaroid, a pressed sprig, pencil sketches and a seed envelope.",
-          "kind": "Screenshot",
-          "cap": "The wild raspberry page."
+          "img": "../img/devlog/journal_ten_tabs_harvest.jpg",
+          "alt": "The Harvest page of the field journal, with the day’s picks, their grades and where each one went, and the rail of ten paper tabs down the right edge.",
+          "kind": "Game art",
+          "cap": "The Harvest page, with the new rail of ten tabs."
         }
       ]
     },
@@ -93,10 +93,10 @@
             "Every painted door now sits on the tile in front of it. Stand on that square, click the door, and you're in. The coop also grew tall enough to walk into.",
             "The evening light follows the real sun for the date: a warm glow before sunset, a blue dusk after. The field crops were repainted at 128 pixels across, drawn from more than three hundred finished paintings."
           ],
-          "img": "../img/devlog/art/art__assets__terrain__props__chicken_coop_front.webp",
-          "alt": "A painted wooden chicken coop seen from the front.",
+          "img": "../img/devlog/scale_lock_buildings.jpg",
+          "alt": "The scale lock sheet: the cottage, the yard shed, the greenhouse and the well, each standing on a 64-pixel tile grid next to the farmer for scale.",
           "kind": "Game art",
-          "cap": "The coop, now tall enough to walk into."
+          "cap": "The scale lock: every building measured against the farmer, 93 pixels and 1.75 metres tall."
         },
         {
           "id": "junk-on-the-land",
@@ -146,9 +146,9 @@
             "A new farm now starts in the car, stuck in traffic, daydreaming about a place of your own. From there it runs through the grocery run, the chores, the budget jar and the bank, and ends with the SOLD sign coming down.",
             "These had been built as separate mini-games. On 3 November FractiousChimp said, \"let's make this playable,\" and by that evening they ran in order. The first full playtest was that Thursday at 7 PM."
           ],
-          "img": "../img/devlog/art/art__opening__beats__car__art__traffic__traffic_bg.webp",
-          "alt": "A painted view of a traffic jam through a car windshield.",
-          "kind": "Game art",
+          "img": "../img/stills/opening_traffic_current.jpg",
+          "alt": "The view from the driver’s seat at dusk: a line of cars with their brake lights on, stuck in traffic.",
+          "kind": "Screenshot",
           "cap": "Where every farm starts: going nowhere."
         }
       ]
@@ -188,10 +188,10 @@
             "The yard creek had 187 stones on its banks and 12 tufts of grass. It looked like a gravel pit with a water feature. Every room got a map of which tiles are soft or rocky bank and how deep each patch of water runs.",
             "Water plants now grow only where they would: cattail in colonies, pickerelweed at the slow shallow edge. After more than a dozen passes, FractiousChimp looked at the creek on Sunday evening and said the bank was much better."
           ],
-          "img": "../img/devlog/art/art__assets__forage__basket__cattail.webp",
-          "alt": "A painted bundle of cattails.",
-          "kind": "Game art",
-          "cap": "Cattail, which now grows where cattail grows."
+          "img": "../img/devlog/creek_bank_dec2026.jpg",
+          "alt": "The yard creek in the game: a green bank of grass tussocks and scattered stones running down to the water, with tall reeds on the far side.",
+          "kind": "Screenshot",
+          "cap": "The yard creek bank as it looks in the build today."
         },
         {
           "id": "the-yard-holds",
@@ -411,19 +411,15 @@
           "alt": "An old computer game on a vintage monitor.",
           "kind": "Photo",
           "cap": "Where it started.",
-          "chipsLabel": "Played, loved, learned from",
+          "chipsLabel": "The cozy farming hall of fame",
           "chips": [
-            "Pong",
-            "Atari",
-            "ColecoVision",
-            "Nintendo",
-            "King's Quest",
-            "SimCity",
-            "Dracula Unleashed",
-            "Harvest Moon",
             "Stardew Valley",
             "Coral Island",
             "Fields of Mistria",
+            "Roots of Pacha",
+            "Sun Haven",
+            "Palia",
+            "Story of Seasons",
             "The Biggest Little Farm"
           ]
         }
