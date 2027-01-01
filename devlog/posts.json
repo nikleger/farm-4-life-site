@@ -220,10 +220,10 @@
             "FractiousChimp asked for land that starts \"tired, not dead,\" then asked our plant lead what a worn-out field would do if the plants decided for themselves. By the next evening there was a test bench: one room you can run ten or twenty years forward to watch what comes back.",
             "It started with a history. Decades of corn, and hay hauled off every year."
           ],
-          "img": "../img/devlog/art/art__assets__journal__soil-grades__wild-sq1-crumbly.webp",
-          "alt": "A painted tile of crumbly soil grown over with wild plants.",
-          "kind": "Game art",
-          "cap": "Crumbly soil, the good kind."
+          "img": "../img/devlog/nine_rooms_year100.jpg",
+          "alt": "The nine rooms from above after the simulation ran forward on its own: tired fields grown back into meadow and young woods around the cottage, creek and river.",
+          "kind": "Screenshot",
+          "cap": "The nine rooms, left alone a hundred years."
         },
         {
           "id": "hive-polaroid",
@@ -246,10 +246,10 @@
             "We carried a field camera into the yard. Lift it on a find, lean in until the glass holds what you meant, and shoot. The plant stays where it is. Looking isn't picking.",
             "That turned the Forage pages into a family book: a polaroid, with a pressed sprig or a spore print beside it. The index gets a pencil sketch."
           ],
-          "img": "../img/devlog/devlog_012_strawberry_looking_glass_macro.webp",
-          "alt": "A painted close-up of wild strawberries.",
+          "img": "../img/devlog/strawberry_polaroid.jpg",
+          "alt": "A polaroid of wild strawberries in flower and fruit on the forest floor, taped at the top.",
           "kind": "Game art",
-          "cap": "Wild strawberries through the looking-glass."
+          "cap": "Wild strawberries, kept as a polaroid."
         },
         {
           "id": "film-first",
