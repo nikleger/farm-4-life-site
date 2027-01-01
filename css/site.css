@@ -469,3 +469,7 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 .hof-grid span{display:block;text-align:center;font-size:14px;margin-top:4px;color:#3a2a1c}
 .ratrace ul{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:760px){.ratrace ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hof-grid a{display:block;color:inherit;text-decoration:none}
+.hof-grid a:hover span,.hof-grid a:focus span{text-decoration:underline}
+.hof-grid a:hover img{filter:brightness(1.06)}
+.hof .hof-grid + .chips-h{margin-top:18px}

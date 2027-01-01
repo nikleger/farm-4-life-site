@@ -28,11 +28,14 @@ const parts = [];
 for (const month of data.months) {
   parts.push(`<h2 class="month" id="${month.id}">${esc(month.label)}</h2>`);
   for (const post of month.posts) {
-    const pic = post.hof ? `<figure class="still hof"><p class="chips-h">${esc(post.chipsLabel || '')}</p><ul class="hof-grid">${post.hof.map((h) => `<li><img src="${h.img}" alt="${clean(h.name)}" loading="lazy"><span>${esc(h.name)}</span></li>`).join('')}</ul></figure>` : (!post.img && post.chips) ? `<figure class="still chipsonly"><p class="chips-h">${esc(post.chipsLabel || '')}</p><ul class="chips">${post.chips.map((c) => `<li>${esc(c)}</li>`).join('')}</ul></figure>` : post.img
+    const hofLi = (h) => (h.url ? `<li><a href="${h.url}" target="_blank" rel="noopener"><img src="${h.img}" alt="${clean(h.name)}" loading="lazy"><span>${esc(h.name)}</span></a></li>` : `<li><img src="${h.img}" alt="${clean(h.name)}" loading="lazy"><span>${esc(h.name)}</span></li>`);
+    const hofGroups = post.hof ? [{ label: post.chipsLabel || '', items: post.hof }, ...(post.hofMore || [])] : [];
+    const pic = post.hof ? `<figure class="still hof">${hofGroups.map((g) => `<p class="chips-h">${esc(g.label)}</p><ul class="hof-grid">${g.items.map(hofLi).join('')}</ul>`).join('')}</figure>` : (!post.img && post.chips) ? `<figure class="still chipsonly"><p class="chips-h">${esc(post.chipsLabel || '')}</p><ul class="chips">${post.chips.map((c) => `<li>${esc(c)}</li>`).join('')}</ul></figure>` : post.img
       ? `<figure class="still"><img src="${post.img}" alt="${clean(post.alt || '')}"${post.cut ? ' class="cut"' : ''} loading="lazy"><figcaption><span class="kind">${esc(post.kind || 'Game art')}</span>${clean(post.cap || '')}</figcaption>${post.chips ? `<p class="chips-h">${esc(post.chipsLabel || '')}</p><ul class="chips">${post.chips.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}</figure>`
       : '';
     const cls = ['post', (post.img || post.chips || post.hof) ? '' : 'words', post.cut ? 'sprite' : '', post.letter ? 'letter' : ''].filter(Boolean).join(' ');
-    const body = post.body.map((p) => `<p>${clean(p)}</p>`).join('');
+    const linkify = (h) => Object.entries(post.links || {}).reduce((acc, [t, u]) => acc.replace(esc(t), `<a href="${u}" rel="noopener">${esc(t)}</a>`), h);
+    const body = post.body.map((p) => `<p>${linkify(clean(p))}</p>`).join('');
     parts.push(`<article class="${cls}" id="${post.id}" aria-labelledby="t-${post.id}">${pic}<div><span class="tag">${esc(post.date)}</span><h3 class="post-title" id="t-${post.id}">${clean(post.title)}</h3>${body}</div></article>`);
   }
 }

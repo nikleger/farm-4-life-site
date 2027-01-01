@@ -12,7 +12,10 @@
           "body": [
             "As we start to get a little bit more public presence, the studio needed a name and its director an appropriate handle.",
             "As an homage to the legendary ConcernedApe, what’s more befitting than Cartload Studios for a group of digital monkeys led by a FractiousChimp, toiling to help you heal the soil and haul the harvest bounty home?"
-          ]
+          ],
+          "links": {
+            "ConcernedApe": "https://www.concernedape.com/"
+          }
         },
         {
           "id": "the-land-heals",
@@ -411,35 +414,53 @@
           "hof": [
             {
               "img": "../img/hof/stardew_valley.jpg",
-              "name": "Stardew Valley"
+              "name": "Stardew Valley",
+              "url": "https://store.steampowered.com/app/413150/"
             },
             {
               "img": "../img/hof/coral_island.jpg",
-              "name": "Coral Island"
+              "name": "Coral Island",
+              "url": "https://store.steampowered.com/app/1158160/"
             },
             {
               "img": "../img/hof/fields_of_mistria.jpg",
-              "name": "Fields of Mistria"
+              "name": "Fields of Mistria",
+              "url": "https://store.steampowered.com/app/2142790/"
             },
             {
               "img": "../img/hof/roots_of_pacha.jpg",
-              "name": "Roots of Pacha"
+              "name": "Roots of Pacha",
+              "url": "https://store.steampowered.com/app/1245560/"
             },
             {
               "img": "../img/hof/sun_haven.jpg",
-              "name": "Sun Haven"
+              "name": "Sun Haven",
+              "url": "https://store.steampowered.com/app/1432860/"
             },
             {
               "img": "../img/hof/palia.jpg",
-              "name": "Palia"
+              "name": "Palia",
+              "url": "https://store.steampowered.com/app/2707930/"
             },
             {
               "img": "../img/hof/story_of_seasons.jpg",
-              "name": "Story of Seasons"
-            },
+              "name": "Story of Seasons",
+              "url": "https://store.steampowered.com/app/2508780/"
+            }
+          ],
+          "links": {
+            "ConcernedApe": "https://www.concernedape.com/"
+          },
+          "hofMore": [
             {
-              "img": "../img/hof/biggest_little_farm_wide.jpg",
-              "name": "The Biggest Little Farm"
+              "label": "Real-life inspirations",
+              "items": [
+                {
+                  "img": "../img/hof/biggest_little_farm_wide.jpg",
+                  "name": "The Biggest Little Farm",
+                  "url": "https://www.thebiggestlittlefarmmovie.com/"
+                }
+              ]
             }
           ]
         }
