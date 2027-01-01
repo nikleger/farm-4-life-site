@@ -459,6 +459,21 @@
                   "img": "../img/hof/biggest_little_farm_wide.jpg",
                   "name": "The Biggest Little Farm",
                   "url": "https://www.thebiggestlittlefarmmovie.com/"
+                },
+                {
+                  "img": "../img/hof/kiss_the_ground_wide.jpg",
+                  "name": "Kiss the Ground",
+                  "url": "https://kissthegroundmovie.com/"
+                },
+                {
+                  "img": "../img/hof/common_ground_wide.jpg",
+                  "name": "Common Ground",
+                  "url": "https://commongroundfilm.org/"
+                },
+                {
+                  "img": "../img/hof/groundswell_wide.jpg",
+                  "name": "Groundswell",
+                  "url": "https://bigpictureranch.com/groundswell/"
                 }
               ]
             }
