@@ -305,10 +305,10 @@
             "The groundhog arrived. It sits up, waddles and grazes head down, and it shows up near your crops at dusk and dawn, like they always do.",
             "The axe started felling trees in three swings, and you can build your first hugel mound from wood and compost. Soil stopped being a hidden number and became something you can see in the journal, improving one grade a season if you treat it right."
           ],
-          "img": "../img/stills/groundhog_burrow.jpg",
-          "alt": "A groundhog by its burrow at the edge of the carrot bed, with the farmer standing in the garden.",
+          "img": "../img/devlog/aug2026_studio_build.jpg",
+          "alt": "The studio build at the end of summer: dirt paths between planted beds, a few small buildings and the farmer, with the old cream sidebar showing money, energy, the rain barrel and farm health.",
           "kind": "Screenshot",
-          "cap": "The groundhog by its burrow, eyeing the carrots."
+          "cap": "The studio build at the end of that summer, old sidebar and all."
         },
         {
           "id": "the-garden-you-walk",
@@ -407,10 +407,6 @@
             "A lot of the lessons in it come from real life: rescuing birds and raccoons, and dealing with the wildlife that eats your crops. If the game makes a few players want to try the real thing and reconnect with the land, that would be the best outcome I can think of.",
             "So I built a team of agents and started making a farm game about growing your own food and looking after land, even on a small plot. This page follows that, week by week."
           ],
-          "img": "../img/devlog/devlog_001_childhood_dracula_unleashed.webp",
-          "alt": "An old computer game on a vintage monitor.",
-          "kind": "Photo",
-          "cap": "Where it started.",
           "chipsLabel": "The cozy farming hall of fame",
           "chips": [
             "Stardew Valley",

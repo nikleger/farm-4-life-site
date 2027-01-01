@@ -459,3 +459,5 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 @media (max-width:760px){.ratrace ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .ratrace ul{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:760px){.ratrace ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.post .still.chipsonly{align-self:start;padding:14px 12px}
+.post .still.chipsonly .chips-h{margin-top:0}
