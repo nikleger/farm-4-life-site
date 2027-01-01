@@ -446,6 +446,11 @@
               "img": "../img/hof/story_of_seasons.jpg",
               "name": "Story of Seasons",
               "url": "https://store.steampowered.com/app/2508780/"
+            },
+            {
+              "img": "../img/hof/dinkum.jpg",
+              "name": "Dinkum",
+              "url": "https://store.steampowered.com/app/1062520/"
             }
           ],
           "links": {
