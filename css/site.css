@@ -475,3 +475,6 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 .hof .hof-grid + .chips-h{margin-top:18px}
 .post .still.hof .chips-h{font-weight:700;font-size:21px;color:var(--ink);margin:2px 4px 12px;letter-spacing:.2px}
 .post .still.hof .hof-grid + .chips-h{margin-top:30px;padding-top:18px;border-top:1.5px solid rgba(61,47,36,.2)}
+.cards.sys .card.wide-pic .frame{width:56%}
+.cards.sys .card.wide-pic .frame.photo img{padding:8px;box-sizing:border-box}
+@media (max-width:560px){.cards.sys .card.wide-pic .frame{width:auto;min-height:230px}}
