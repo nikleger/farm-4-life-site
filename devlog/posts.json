@@ -106,14 +106,14 @@
           "date": "21 November 2026",
           "title": "The last owners left junk",
           "body": [
-            "Every farm you buy comes with somebody else's mess. Ours has stone piles, old wire, windfall and a couple of rotted bales along the field edges. A mattock deals with some of it. Wire cutters deal with the rest.",
+            "Every farm you buy comes with somebody else's mess. Ours has a barn full of it, plus stone piles, old wire, windfall and a couple of rotted bales along the field edges. A mattock deals with some of it. Wire cutters deal with the rest.",
             "The junk is useful once you look at it twice. The stone pile can become a path, and the rotten bale goes in the compost."
           ],
-          "img": "../img/devlog/art/art__assets__fixer__debris__stone_pile_a.png",
-          "alt": "A painted pile of field stones.",
+          "img": "../img/devlog/barn_junk.png",
+          "alt": "The old barn from above, roof off: tires, bales, stacked windows, bricks, a stone pile, a heap of scrap and lumber, cobwebs in every corner, and a clear path from the doors to the loft ladder.",
           "kind": "Game art",
-          "cap": "A stone pile, future path.",
-          "cut": true
+          "cap": "The old barn, as the last owners left it.",
+          "art": true
         },
         {
           "id": "felling-in-the-woods",

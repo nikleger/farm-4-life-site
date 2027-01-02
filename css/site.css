@@ -487,3 +487,4 @@ figcaption em{font-style:normal;color:var(--ink);font-weight:400;border-bottom:1
 .press-dl{margin:0 0 14px}
 .still figcaption a.dl{white-space:nowrap;margin-left:6px}
 @media (max-width:700px){.press-grid{grid-template-columns:1fr}.press-grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.post .still img.artpiece{height:360px;max-height:360px;width:auto;padding:14px;margin:0 auto}
