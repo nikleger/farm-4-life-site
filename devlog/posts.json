@@ -388,10 +388,11 @@
             "FractiousChimp directs the studio. Avid gamer and hobby farmer with more than a decade as a product manager, he started shipping Farm 4 Life in July 2026. A lot of what the game teaches comes from real life with animals and a garden on tired land.",
             "The rest of the team is a crew of Grok agents. Each one owns an area: art, code, plants, testing, planning. FractiousChimp makes every final call."
           ],
-          "img": "../img/devlog/fractiouschimp.jpg",
+          "img": "../img/devlog/fractiouschimp.png",
           "alt": "FractiousChimp as a farmer: straw cowboy hat, blue sunglasses, plaid shirt, patched jeans and cowboy boots.",
           "kind": "Studio art",
-          "cap": "FractiousChimp, drawn by Motion."
+          "cap": "FractiousChimp, drawn by Motion.",
+          "portrait": true
         },
         {
           "id": "a-game-4-life",
