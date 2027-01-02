@@ -388,11 +388,10 @@
             "FractiousChimp directs the studio. Avid gamer and hobby farmer with more than a decade as a product manager, he started shipping Farm 4 Life in July 2026. A lot of what the game teaches comes from real life with animals and a garden on tired land.",
             "The rest of the team is a crew of Grok agents. Each one owns an area: art, code, plants, testing, planning. FractiousChimp makes every final call."
           ],
-          "img": "../img/devlog/journal/farmer_0_summer.png",
-          "alt": "The farmer in summer clothes.",
-          "kind": "Game art",
-          "cap": "The farmer from the first weeks, before she was redrawn.",
-          "cut": true
+          "img": "../img/devlog/fractiouschimp.jpg",
+          "alt": "FractiousChimp as a farmer: straw cowboy hat, blue sunglasses, plaid shirt, patched jeans and cowboy boots.",
+          "kind": "Studio art",
+          "cap": "FractiousChimp, drawn by Motion."
         },
         {
           "id": "a-game-4-life",
@@ -418,9 +417,9 @@
               "url": "https://store.steampowered.com/app/413150/"
             },
             {
-              "img": "../img/hof/coral_island.jpg",
-              "name": "Coral Island",
-              "url": "https://store.steampowered.com/app/1158160/"
+              "img": "../img/hof/palia.jpg",
+              "name": "Palia",
+              "url": "https://store.steampowered.com/app/2707930/"
             },
             {
               "img": "../img/hof/fields_of_mistria.jpg",
@@ -428,9 +427,9 @@
               "url": "https://store.steampowered.com/app/2142790/"
             },
             {
-              "img": "../img/hof/roots_of_pacha.jpg",
-              "name": "Roots of Pacha",
-              "url": "https://store.steampowered.com/app/1245560/"
+              "img": "../img/hof/dinkum.jpg",
+              "name": "Dinkum",
+              "url": "https://store.steampowered.com/app/1062520/"
             },
             {
               "img": "../img/hof/sun_haven.jpg",
@@ -438,9 +437,9 @@
               "url": "https://store.steampowered.com/app/1432860/"
             },
             {
-              "img": "../img/hof/palia.jpg",
-              "name": "Palia",
-              "url": "https://store.steampowered.com/app/2707930/"
+              "img": "../img/hof/coral_island.jpg",
+              "name": "Coral Island",
+              "url": "https://store.steampowered.com/app/1158160/"
             },
             {
               "img": "../img/hof/story_of_seasons.jpg",
@@ -448,9 +447,9 @@
               "url": "https://store.steampowered.com/app/2508780/"
             },
             {
-              "img": "../img/hof/dinkum.jpg",
-              "name": "Dinkum",
-              "url": "https://store.steampowered.com/app/1062520/"
+              "img": "../img/hof/roots_of_pacha.jpg",
+              "name": "Roots of Pacha",
+              "url": "https://store.steampowered.com/app/1245560/"
             }
           ],
           "links": {
